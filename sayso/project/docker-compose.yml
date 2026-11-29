@@ -1,0 +1,5 @@
+services:
+  sayso:
+    build: .
+    ports:
+      - "3000:80"
