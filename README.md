@@ -16,7 +16,6 @@ Then open http://localhost:3000 in **Chrome**.
 
 No API keys or `.env` file are needed. The app starts and works with a built-in demo extractor. Without a key it shows a small "LLM key not set, using demo extraction" message.
 
-Live demo: https://sayso-olive.vercel.app/
 
 ## Try it in 30 seconds
 
